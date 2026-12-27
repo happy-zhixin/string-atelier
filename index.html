@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8f7f2" />
+    <meta
+      name="description"
+      content="弦外 String Atelier，打开浏览器就能弹木吉他、尤克里里和钢琴。听音扒谱、循环慢练，或录下自己的旋律。"
+    />
+    <title>弦外 · String Atelier</title>
+    <link rel="icon" href="./assets/pick.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="head wrap">
+        <a class="brand" href="#" aria-label="弦外 首页"
+          ><img src="./assets/pick.svg" alt="" /><b>弦外</b><em>String Atelier</em></a
+        >
+        <nav aria-label="演奏模式"></nav>
+        <div class="tools">
+          <button data-do="library" class="line" title="选择练习曲">
+            <i data-icon="books"></i>曲库
+          </button>
+          <span class="divide"></span>
+          <button data-do="volume" class="square" title="音量" aria-label="音量"></button>
+          <button data-do="help" class="square" title="玩法与快捷键" aria-label="玩法与快捷键">
+            <i data-icon="help"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="lesson"></div>
+      <aside id="along" class="paper" hidden></aside>
+      <section id="stage" class="paper"></section>
+      <section id="instrument">
+        <div id="bar"></div>
+        <div id="board"></div>
+        <div id="guide"></div>
+      </section>
+      <div id="reaction" role="status"></div>
+    </main>
+    <div id="menu" hidden></div>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <div id="toast" role="status"></div>
+    <input hidden type="file" accept="audio/*,.m4a,.wav,.mp3,.ogg,.flac" id="upload" />
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "string-atelier",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/music.test.js",
+    "test:browser": "node tests/browser.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}
